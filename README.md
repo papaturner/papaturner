@@ -20,8 +20,6 @@ Looking for entry level software engineer roles in Central Florida.
 | [Titanic Survival](https://github.com/papaturner/Titanic-Research-Project) | Predicting who survived with 82.7% accuracy | scikit-learn |
 | [Octopus RAG](https://github.com/papaturner/RAG_Octopus) | Question answering that sticks to its source | OpenAI, FAISS |
 | [Fitness Warrior](https://github.com/papaturner/MyWarrior-App) | Android RPG where workouts level you up (team project) | Kotlin |
-| [Pixie Path Deals](https://github.com/papaturner/pixiepath-deals) | Deals feed for my iOS app that rebuilds itself every hour | Node.js, GitHub Actions |
-| [Pixie Path Live](https://github.com/papaturner/pixiepath-live) | Script that checks menu pages and keeps drink prices up to date | Python |
 | [Date Night Generator](https://github.com/papaturner/Building-a-Rule-Based-AI-System-with-Python) | Desktop app that picks a date idea from 27 rules | Python, tkinter |
 
 ## Skills
