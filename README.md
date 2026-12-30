@@ -1,6 +1,6 @@
 # Hi, I'm Max
 
-I'm an Engineer (Tech 2) at the Dr. Phillips Center and a Computer Science (AI) student at Full Sail University. I spent years fixing aircraft in the Air Force and rides at Disney, and now I build software that solves problems I see on the job.
+I'm an Engineer (Tech 2) at the Dr. Phillips Center and a Computer Science (AI) student at Full Sail University with a 4.0 GPA. I spent years fixing aircraft in the Air Force and rides at Disney, and now I build software that solves problems I see on the job.
 
 Based in Orlando, Florida. 
 Looking for entry level software engineer roles in Central Florida.
@@ -35,10 +35,16 @@ Looking for entry level software engineer roles in Central Florida.
 
 **AI and data**
 
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+Computer vision with YOLO, natural language processing, transformers, RAG and TensorBoard.
 
 **Apps and tools**
 
@@ -62,7 +68,8 @@ Looking for entry level software engineer roles in Central Florida.
 
 ## Education and certifications
 
-* B.S. in Computer Science (AI), Full Sail University, expected May 2027
+* B.S. in Computer Science (AI), Full Sail University, 4.0 GPA, expected May 2027
+* Coursework: Computer Vision, Natural Language Processing, Deep Learning, Machine Intelligence Systems, Security in AI, Human-AI Interaction, Data Visualization, Databases and Probability
 * Associate's degree in Computer Science, Full Sail University, 2026
 * General Radiotelephone Operator License
 * Code Generation and Optimization Using IBM Granite, IBM SkillsBuild, 2025
