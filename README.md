@@ -9,7 +9,7 @@ Looking for entry level software engineer roles in Central Florida.
 
 * **Hands on background:** more than 10 years working on aircraft, theme park rides and electrical systems
 * **Leadership:** NCOIC in the Air Force and one of the lead mechanics on Test Track 3.0
-* **Software that gets used:** I built maintenance boards that track ride vehicle status and a fault isolation app to help technicians troubleshoot faster
+* **Software for real jobs:** I built maintenance boards that track ride vehicle status and a fault isolation app to help technicians troubleshoot faster
 
 ## Projects
 
