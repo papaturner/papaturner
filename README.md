@@ -17,6 +17,7 @@ Looking for entry level software engineer roles in Central Florida.
 |---|---|---|
 | [Amakobe PII Patrol](https://github.com/papaturner/amakobe-pii-patrol) | Browser game that teaches data privacy ([play it](https://papaturner.github.io/amakobe-pii-patrol/)) | JavaScript, Python |
 | [Deep Learning](https://github.com/papaturner/Deep-Learning) | Neural networks including a 99.3% accurate cyber attack detector | PyTorch |
+| [AI Computer Vision](https://github.com/papaturner/Artificial_Intelligence_Ecosystem/tree/main/Image_Classification) | Image classifier that shows where the AI is looking plus my own anime photo filter (built on class starter code) | TensorFlow, OpenCV |
 | [Titanic Survival](https://github.com/papaturner/Titanic-Research-Project) | Predicting who survived with 82.7% accuracy | scikit-learn |
 | [Octopus RAG](https://github.com/papaturner/RAG_Octopus) | Question answering that sticks to its source | OpenAI, FAISS |
 | [Fitness Warrior](https://github.com/papaturner/MyWarrior-App) | Android RPG where workouts level you up (team project) | Kotlin |
